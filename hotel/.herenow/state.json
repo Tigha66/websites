@@ -1,0 +1,10 @@
+{
+  "publishes": {
+    "vowful-igloo-snjd": {
+      "siteUrl": "https://vowful-igloo-snjd.here.now/",
+      "claimToken": "9c037b2adda767f78fe35dffcfb64ea2db471ace90a5f8c74ee1b6b5b73c4498",
+      "claimUrl": "https://here.now/claim?slug=vowful-igloo-snjd&token=9c037b2adda767f78fe35dffcfb64ea2db471ace90a5f8c74ee1b6b5b73c4498",
+      "expiresAt": "2026-03-13T23:19:15.469Z"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "publishes": {
+    "centered-mudra-gsmr": {
+      "siteUrl": "https://centered-mudra-gsmr.here.now/",
+      "claimToken": "6ddc7e7604d937fb5bd82f9f8ff491ac5b688e7bb3bda891fceb45e66c659c76",
+      "claimUrl": "https://here.now/claim?slug=centered-mudra-gsmr&token=6ddc7e7604d937fb5bd82f9f8ff491ac5b688e7bb3bda891fceb45e66c659c76",
+      "expiresAt": "2026-03-13T23:25:54.366Z"
+    }
+  }
+}

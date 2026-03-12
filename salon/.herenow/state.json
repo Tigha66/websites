@@ -1,0 +1,10 @@
+{
+  "publishes": {
+    "ground-violet-mvp8": {
+      "siteUrl": "https://ground-violet-mvp8.here.now/",
+      "claimToken": "7ba6addaca84280dc83c9cf00e6b4d38a8dcb809240ea62d306047c1bd251eaf",
+      "claimUrl": "https://here.now/claim?slug=ground-violet-mvp8&token=7ba6addaca84280dc83c9cf00e6b4d38a8dcb809240ea62d306047c1bd251eaf",
+      "expiresAt": "2026-03-13T23:25:59.532Z"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "publishes": {
+    "hearty-geyser-nrr6": {
+      "siteUrl": "https://hearty-geyser-nrr6.here.now/",
+      "claimToken": "4e08926b88cc98ab2bdc8753869314989f3855884357ac94e8549b64431f8ba6",
+      "claimUrl": "https://here.now/claim?slug=hearty-geyser-nrr6&token=4e08926b88cc98ab2bdc8753869314989f3855884357ac94e8549b64431f8ba6",
+      "expiresAt": "2026-03-13T23:26:04.974Z"
+    }
+  }
+}

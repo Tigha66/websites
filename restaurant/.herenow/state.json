@@ -1,0 +1,10 @@
+{
+  "publishes": {
+    "ember-guitar-5yxk": {
+      "siteUrl": "https://ember-guitar-5yxk.here.now/",
+      "claimToken": "5deb407bb8c045a3b009ea4d3109ab90ed4dc8e7c5c97df905a08164bb05a54d",
+      "claimUrl": "https://here.now/claim?slug=ember-guitar-5yxk&token=5deb407bb8c045a3b009ea4d3109ab90ed4dc8e7c5c97df905a08164bb05a54d",
+      "expiresAt": "2026-03-13T23:19:09.858Z"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "publishes": {
+    "mantra-quasar-axxp": {
+      "siteUrl": "https://mantra-quasar-axxp.here.now/",
+      "claimToken": "94d0351a9931cc6cbc98238372afdf382ed3386b8d84e15c894c9cee78da2378",
+      "claimUrl": "https://here.now/claim?slug=mantra-quasar-axxp&token=94d0351a9931cc6cbc98238372afdf382ed3386b8d84e15c894c9cee78da2378",
+      "expiresAt": "2026-03-13T23:26:09.929Z"
+    }
+  }
+}
