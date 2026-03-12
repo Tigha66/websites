@@ -1,0 +1,10 @@
+{
+  "publishes": {
+    "solar-summit-8z2q": {
+      "siteUrl": "https://solar-summit-8z2q.here.now/",
+      "claimToken": "9aad1d78415e1cc34c60ed2d79d794b31cd32a323d6c45aeac63564c5515469f",
+      "claimUrl": "https://here.now/claim?slug=solar-summit-8z2q&token=9aad1d78415e1cc34c60ed2d79d794b31cd32a323d6c45aeac63564c5515469f",
+      "expiresAt": "2026-03-13T23:15:26.749Z"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "publishes": {
+    "yearly-cobble-48w8": {
+      "siteUrl": "https://yearly-cobble-48w8.here.now/",
+      "claimToken": "8d14d93a443862758a7c6ec316afd9671360e11e67717beca14bd5c8ebc8778d",
+      "claimUrl": "https://here.now/claim?slug=yearly-cobble-48w8&token=8d14d93a443862758a7c6ec316afd9671360e11e67717beca14bd5c8ebc8778d",
+      "expiresAt": "2026-03-13T23:13:32.787Z"
+    }
+  }
+}

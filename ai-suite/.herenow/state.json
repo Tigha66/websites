@@ -1,0 +1,10 @@
+{
+  "publishes": {
+    "inner-timber-k5v9": {
+      "siteUrl": "https://inner-timber-k5v9.here.now/",
+      "claimToken": "2e1379ff6d9bcc112486c0c08bae2b1a913ec2f8118a1231de64d9a872ef81db",
+      "claimUrl": "https://here.now/claim?slug=inner-timber-k5v9&token=2e1379ff6d9bcc112486c0c08bae2b1a913ec2f8118a1231de64d9a872ef81db",
+      "expiresAt": "2026-03-13T23:15:08.221Z"
+    }
+  }
+}
